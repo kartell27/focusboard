@@ -25,7 +25,7 @@ g++ -std=c++17 -Wall -Wextra main.cpp storage.cpp ui.cpp -o focusboard
 ## Запуск
 
 ```bash
-./build/focusboard        # Windows: build\Debug\focusboard.exe
+./build/focusboard
 ```
 
 ## Возможности (меню)
